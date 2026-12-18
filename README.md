@@ -3,7 +3,6 @@
 Qiyas AI Hackathon #2: Addis Ride Demand Forecasting Challenge  
 **Track:** Intelligent Data & AI Engineering (IDAE)  
 **Program:** EDI-Qiyas-CoDiST Advanced Digital Skills Program  
-**Repo:** [kncod/EthioMobility-AI](https://github.com/kncod/EthioMobility-AI)
 
 We forecast hourly ride demand for 12 Addis Ababa zones (1–14 Nov 2025) by cleaning and joining trips, weather, and events; engineering calendar/weather/event/lag features known at forecast time; and training a chronological HistGradientBoosting model. Validation RMSE ≈ **10.16** trips/hour (MAE ≈ 6.41) vs seasonal naive ≈ 12.08. A Streamlit demo lets ops pick a zone and date for a 24h plan.
 
